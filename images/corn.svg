@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560"><rect width="500" height="560" fill="#f3ebdd"/><g fill="none" stroke="#40583d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M250 130 C170 210 165 390 250 465 C335 390 330 210 250 130Z"/><path d="M250 130 Q120 180 160 380 Q185 445 250 465 M250 130 Q380 180 340 380 Q315 445 250 465"/></g><g><g fill="#d4ae58"><path d="M220 180h20v25h-20zM255 180h20v25h-20zM205 220h20v25h-20zM240 220h20v25h-20zM275 220h20v25h-20zM195 260h20v25h-20zM230 260h20v25h-20zM265 260h20v25h-20zM300 260h20v25h-20zM205 300h20v25h-20zM240 300h20v25h-20zM275 300h20v25h-20zM290 340h20v25h-20zM220 340h20v25h-20zM255 340h20v25h-20z</g></g><path d="M65 500H435" stroke="#d4ae58" stroke-width="2"/><text x="250" y="530" text-anchor="middle" font-family="Georgia,serif" font-size="15" letter-spacing="3" fill="#745a43">MĀRA KAI · BOTANICAL STUDY</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560" role="img" aria-label="Vintage botanical illustration of sweetcorn">
+<rect width="500" height="560" fill="#f3ebdd"/>
+<g fill="none" stroke="#40583d" stroke-linecap="round" stroke-linejoin="round">
+<path d="M245 445C205 350 185 240 224 110M260 445C300 350 310 235 275 105" stroke-width="5"/>
+<path d="M245 435C150 365 90 285 90 190C175 245 230 315 245 435Z" fill="#899779" stroke-width="4"/>
+<path d="M260 435C350 360 410 275 410 180C330 245 275 320 260 435Z" fill="#899779" stroke-width="4"/>
+<path d="M250 430C205 350 180 250 205 145C220 100 280 100 295 145C320 250 295 350 250 430Z" fill="#d4ae58" stroke-width="5"/>
+<path d="M205 150C185 235 200 340 250 430M295 150C315 235 300 340 250 430" stroke-width="3"/>
+<path d="M215 170l65 18m-72 20l80 20m-82 20l88 20m-85 20l82 20m-76 20l70 20m-60 20l50 18" stroke="#a77e36" stroke-width="2"/>
+<path d="M245 110C230 70 215 50 195 35M260 110C275 65 300 45 320 30" stroke="#899779" stroke-width="4"/>
+</g>
+<g fill="#745a43" font-family="Georgia,serif" text-anchor="middle"><text x="250" y="505" font-size="15" letter-spacing="3">MĀRA KAI · BOTANICAL STUDY</text></g>
+</svg>

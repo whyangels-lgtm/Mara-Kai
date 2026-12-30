@@ -13,3 +13,37 @@
 .garden-map-canvas{touch-action:none;user-select:none}.garden-map-svg{touch-action:none}.map-feature{cursor:grab}.map-feature:active{cursor:grabbing}.map-feature .resize-handle{cursor:nwse-resize;opacity:.95}.map-feature:not(.selected) .resize-handle{opacity:.65}.map-feature.selected .feature-label-bg{stroke:var(--tomato);stroke-width:3}.map-feature .feature-art{pointer-events:none}.map-feature text,.map-feature .feature-label-bg{pointer-events:none}.map-feature-row{gap:7px}.map-feature-row .text-btn{white-space:nowrap}.garden-map-toolbar select{min-width:105px}
 /* Individual garden-map feature rotation */
 .map-feature{cursor:grab;touch-action:none}.map-feature:active{cursor:grabbing}.rotate-handle{cursor:grab;touch-action:none}.map-feature.selected .rotate-handle{filter:drop-shadow(0 1px 2px #40583d)}
+
+/* Botanical artwork and interface finish */
+:root{--paper:#f3ebdd;--card:#fcf8ef;--line:#d2c2a3}
+body{background-image:url('../images/paper-grain.svg');background-repeat:repeat;background-size:180px 180px}
+.hero,.panel,.stat,.plant-card,.seed-card,.garden-map-panel{box-shadow:0 7px 22px rgba(69,55,35,.055)}
+.hero{border-color:#c9c9a9;background:linear-gradient(112deg,#e4e8d8 0%,#f0e5cf 100%)}
+.hero:after{content:'';width:190px;height:190px;right:10%;top:-18px;background:url('../images/botanical-corner.svg') center/contain no-repeat;opacity:.24;transform:rotate(12deg)}
+.plant-card img,.seed-card img{background:linear-gradient(145deg,#f4eddf,#e9dfca);border:1px solid #dfd2b8;border-radius:50%;padding:0;object-fit:contain}
+.seed-card{background:linear-gradient(135deg,#fffaf1,#f6efdf);border-color:#d9c9aa}
+.seed-card img{width:68px;height:68px}
+.panel h2,.section-head h2{letter-spacing:-.2px}
+.btn,.nav-link,.quick,.pill,.icon-btn{transition:background .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+.btn:hover,.quick:hover{transform:translateY(-1px);box-shadow:0 5px 12px #40583d18}
+.nav-link:not(.active):hover{background:#dcdcc9;color:var(--green)}
+.tag{border:1px solid #dbe2cf}
+.empty{background:linear-gradient(135deg,#faf5e9,#f4eddf)}
+.garden-map-canvas{border:1px solid #c9c5a9;box-shadow:inset 0 0 0 5px #f5f0e4}
+.footer{letter-spacing:1px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
+/* Garden builder interaction polish */
+.garden-map-canvas{position:relative;overflow:hidden;isolation:isolate;background:#b9c99a;touch-action:none;cursor:default}
+.garden-map-svg{width:100%;height:auto;min-height:300px;display:block;overflow:visible;touch-action:none;user-select:none;-webkit-user-select:none}
+.map-feature{touch-action:none;cursor:grab;transform-box:view-box;transition:filter .14s ease}
+.map-feature:active,.map-feature.dragging{cursor:grabbing;filter:drop-shadow(0 5px 5px #26351f35)}
+.map-feature .feature-art,.map-feature .feature-label-bg,.map-feature text{pointer-events:none}
+.map-feature .resize-handle,.map-feature .rotate-handle{pointer-events:all;stroke-width:3;transition:r .14s ease,opacity .14s ease,filter .14s ease}
+.map-feature .resize-handle{cursor:nwse-resize}.map-feature .rotate-handle{cursor:grab}
+.map-feature.selected .resize-handle,.map-feature.selected .rotate-handle{filter:drop-shadow(0 2px 3px #26351f55)}
+.map-feature:hover .resize-handle,.map-feature:hover .rotate-handle{opacity:1}
+.zone-row{align-items:center}.zone-row span{flex:1;min-width:0}.zone-row strong{white-space:nowrap}.zone-row .text-btn{padding:4px 6px}
+.garden-tools .btn,.garden-map-toolbar select,.map-feature-row .text-btn{transition:background .16s ease,border-color .16s ease,transform .16s ease,box-shadow .16s ease}
+.garden-tools .btn:hover{transform:translateY(-1px);box-shadow:0 4px 12px #26351f18}
+@media(max-width:620px){.garden-map-svg{min-height:220px}.garden-map-panel{padding:8px}.garden-map-toolbar{align-items:flex-start}.map-feature-row{flex-wrap:wrap}.map-feature-row>div{min-width:calc(100% - 48px)}}
