@@ -163,3 +163,12 @@ body{background-image:url('../images/paper-grain.svg');background-repeat:repeat;
 
 /* Garden map: make the complete feature footprint draggable, not just the rotation control. */
 .map-feature .feature-hit-area{pointer-events:all;fill:transparent;cursor:grab}.map-feature.dragging .feature-hit-area{cursor:grabbing}.map-feature .feature-art,.map-feature .feature-label-bg,.map-feature text{pointer-events:none}.map-feature .resize-handle,.map-feature .rotate-handle{pointer-events:all}
+
+/* Moon phase information is a full-width information banner, not a tool tile. */
+.moon-banner{margin:16px 0 14px;display:grid;grid-template-columns:minmax(220px,.85fr) minmax(0,1.6fr);align-items:center;gap:22px;padding:18px 20px;background:#e9e8d8;border-color:rgba(64,88,61,.2)}
+.moon-banner-heading h2{margin:5px 0 7px;font-family:Georgia,serif;color:var(--green,#40583d);font-size:22px}
+.moon-banner-heading .sub{margin:0;max-width:440px;line-height:1.5}
+.moon-banner .moon-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.moon-banner .moon-item{background:rgba(255,250,241,.72);padding:11px 6px}
+@media(max-width:760px){.moon-banner{grid-template-columns:1fr;gap:14px}.moon-banner .moon-list{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){.moon-banner .moon-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
