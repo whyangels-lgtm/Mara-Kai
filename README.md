@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 # 🌿 MĀRA KAI
 ### MY GARDEN · GROW • GATHER • GIVE
@@ -35,7 +35,7 @@ Garden data is stored locally in your browser. Regular backups are recommended.
 Growing dates and advice vary across Aotearoa. Future recommendations should take account of local climate, frost, growing conditions and the difference between greenhouse and outdoor spaces. Maramataka guidance should be clearly attributed and should not present one calendar as universal across all iwi and rohe.
 
 ---
-
+</div>
 <div align="center">
 
 **MĀRA KAI**  
