@@ -1,44 +1,55 @@
-<div align="left">
+
+<div align="center">
 
 # 🌿 MĀRA KAI
-### MY GARDEN · GROW • GATHER • GIVE
+
+### My Garden · My Growing Journey
 
 *A thoughtful place to keep your garden growing.*
 
-A personal gardening companion designed to help organise, manage and enjoy every part of your garden.
+A personal garden journal and growing companion.
 
-Inspired by vintage botanical illustrations and heritage seed catalogues, MĀRA KAI combines a beautiful botanical aesthetic with practical garden management.
+Designed for everyday gardening in Aotearoa New Zealand.
 
-## 🌱 Features
+</div>
+
+---
+
+## 🌱 About MĀRA KAI
+
+MĀRA KAI brings together the many parts of gardening in one place, from planning and planting to caring for your garden and recording your harvests.
+
+Inspired by vintage botanical illustrations and traditional seed catalogues, it combines a botanical aesthetic with practical garden organisation.
+
+## What you'll find
 
 - **My Garden** – Organise garden beds, greenhouses, pots and growing spaces.
-- **Plant Library** – Explore vegetables, herbs, fruit, flowers and varieties.
-- **Planting Records** – Track sowing, seedlings, transplanting and self-seeded plants.
-- **Seed Library** – Manage seed varieties, suppliers and remaining quantities.
-- **Garden Jobs** – Keep on top of watering, feeding, pruning and harvesting.
-- **Calendar** – Plan seasonal planting and garden activities.
-- **Harvest & Journal** – Record harvests, photos and garden progress.
+- **Plant Library** – Explore vegetables, flowers, herbs, fruit and varieties.
+- **Planting Records** – Keep track of sowing, seedlings, transplanting and self-seeded plants.
+- **Seed Library** – Organise your seed collection by plant family and category.
+- **Garden Jobs** – Record gardening activities and manage care tasks.
+- **Calendar** – View planting dates, garden activities and seasonal guidance.
+- **Garden Intelligence** – Growing advice, companion planting and garden planning.
+- **Harvest & Journal** – Keep a record of harvests, photographs and garden progress.
 
-## 🎨 Design
+## 🎨 The look
 
-A vintage botanical identity featuring parchment, garden green, sage, tomato red and warm gold, with traditional botanical illustrations and a clean modern interface.
+A vintage botanical-inspired identity featuring parchment, garden green, sage, tomato red and warm gold.
 
-## 💾 Technology
+Traditional botanical artwork meets a clean, modern interface.
 
-Built with HTML, CSS and JavaScript, using IndexedDB for local data storage and designed for GitHub Pages and mobile use.
+## 🪴 Built with
 
-Garden data is stored locally in your browser. Regular backups are recommended.
+HTML · CSS · JavaScript · IndexedDB
 
----
-## A note on growing guidance
-
-Growing dates and advice vary across Aotearoa. Future recommendations should take account of local climate, frost, growing conditions and the difference between greenhouse and outdoor spaces. Maramataka guidance should be clearly attributed and should not present one calendar as universal across all iwi and rohe.
+Designed for mobile and desktop, with GitHub Pages hosting and local browser data storage.
 
 ---
-</div>
+
 <div align="center">
 
-**MĀRA KAI**  
-*Plant with intention. Grow with care. Harvest with joy.* 🌿
+*Plant with intention. Grow with care. Harvest with joy.*
+
+**MĀRA KAI** 🌿
 
 </div>
