@@ -100,3 +100,23 @@ body{background-image:url('../images/paper-grain.svg');background-repeat:repeat;
 .seed-catalogue-panel{margin-bottom:24px}.seed-catalogue-panel .section-head{align-items:flex-start}.seed-catalogue-panel .section-head .sub,.seed-packets-section .section-head .sub{margin:6px 0 0;color:var(--muted);font-size:11px}.seed-catalog-grid{display:grid;gap:20px}.seed-catalog-family h3{font:400 16px 'Libre Baskerville',serif;color:var(--green);margin:8px 0 10px}.seed-crop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}.seed-crop-card{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);border-radius:11px;background:#fbf7ed;padding:9px;color:var(--ink);min-width:0}.seed-crop-card:hover{border-color:var(--sage);background:#f3efdf}.seed-crop-card img{width:48px;height:48px;object-fit:contain;border-radius:50%;background:#eee5d4;flex:0 0 auto}.seed-crop-card span{display:grid;gap:4px;min-width:0;flex:1}.seed-crop-card strong{font:600 12px 'Libre Baskerville',serif;color:var(--green)}.seed-crop-card small{font-size:9px;line-height:1.35;color:var(--muted)}.seed-crop-card b{font-size:9px;color:var(--tomato);white-space:nowrap}.seed-option-list{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 15px}.seed-packets-section{margin-top:24px}.seed-packets-section .section-head{align-items:center}.seed-packets-section .seed-family h3{font:400 16px 'Libre Baskerville',serif;color:var(--green)}
 @media(max-width:650px){.seed-crop-grid{grid-template-columns:1fr 1fr}.seed-crop-card{padding:8px;gap:7px}.seed-crop-card img{width:40px;height:40px}.seed-crop-card b{display:none}.seed-catalogue-panel{padding:14px}}
 @media(max-width:420px){.seed-crop-grid{grid-template-columns:1fr}}
+
+/* Plant Library: clear family hierarchy */
+.library-family{margin:22px 0 26px}
+.library-family-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(64,88,61,.18);padding:0 2px 8px;margin-bottom:10px}
+.library-family-head h3{margin:0;color:var(--green,#40583d);font:600 18px Georgia,serif}
+.library-family-head span{font-size:11px;color:var(--muted,#786e5e)}
+.library-family .library-grid{margin-top:0}
+
+/* Garden Intelligence: consistent six-card grid and responsive alignment */
+.intel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:14px}
+.intel-grid .intel-card{box-sizing:border-box;width:100%;min-width:0;min-height:190px;height:100%;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:9px}
+.intel-grid .intel-card h2{margin:0;line-height:1.2;min-height:2.4em}
+.intel-grid .intel-card p{margin:0;flex:1;line-height:1.45}
+.intel-grid .intel-card .tag{margin-top:auto;align-self:flex-start}
+.plant-now-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.plant-now-columns section{min-width:0;background:var(--paper,#f3ebdd);border:1px solid rgba(64,88,61,.14);border-radius:12px;padding:14px}
+.plant-now-columns h3{margin:0 0 7px;color:var(--green,#40583d)}
+.plant-now-columns p{margin:0;line-height:1.5}
+@media(max-width:760px){.intel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.intel-grid .intel-card{min-height:180px;padding:14px}.intel-grid .intel-card h2{font-size:17px}}
+@media(max-width:480px){.intel-grid{grid-template-columns:1fr;gap:10px}.intel-grid .intel-card{min-height:0}.intel-grid .intel-card h2{min-height:0}.plant-now-columns{grid-template-columns:1fr}}
