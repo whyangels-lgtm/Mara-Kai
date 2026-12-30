@@ -120,3 +120,43 @@ body{background-image:url('../images/paper-grain.svg');background-repeat:repeat;
 .plant-now-columns p{margin:0;line-height:1.5}
 @media(max-width:760px){.intel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.intel-grid .intel-card{min-height:180px;padding:14px}.intel-grid .intel-card h2{font-size:17px}}
 @media(max-width:480px){.intel-grid{grid-template-columns:1fr;gap:10px}.intel-grid .intel-card{min-height:0}.intel-grid .intel-card h2{min-height:0}.plant-now-columns{grid-template-columns:1fr}}
+
+/* Seed Library: one collection with catalogue and packet filters */
+.seed-library-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px}
+.seed-library-head h2{margin:3px 0 5px;font:400 27px 'Libre Baskerville',Georgia,serif;color:var(--green)}
+.seed-library-panel{padding:clamp(14px,2.5vw,24px)}
+.seed-library-toolbar{display:flex;flex-direction:column;gap:13px}
+.seed-view-tabs{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding-bottom:13px}
+.seed-view-tabs .pill{white-space:nowrap}
+.seed-catalog-intro,.seed-packets-heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:18px 0 10px}
+.seed-catalog-intro h3,.seed-packets-heading h3{margin:0;color:var(--green);font:400 18px 'Libre Baskerville',Georgia,serif}
+.seed-catalog-intro p,.seed-packets-heading p{margin:4px 0 0}
+.seed-packet-family{margin:20px 0}
+.seed-packet-family h4{margin:0 0 9px;padding-bottom:7px;border-bottom:1px solid var(--line);font:600 15px 'Libre Baskerville',Georgia,serif;color:var(--green)}
+.seed-packet-row{display:flex;align-items:center;gap:12px;padding:11px 4px;border-bottom:1px solid rgba(116,90,67,.13);min-width:0}
+.seed-packet-row>img{width:48px;height:48px;object-fit:contain;background:#f0e8d8;border-radius:10px;flex:0 0 auto}
+.seed-packet-main{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.seed-packet-main strong{overflow-wrap:anywhere}
+.seed-packet-main small{color:var(--muted);font-size:12px}
+.stock-state{font-size:11px;font-weight:650}
+.stock-state.in-stock{color:#496b42}.stock-state.empty-stock{color:#a64e3e}
+.stock-switch{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);white-space:nowrap}
+.stock-switch input{accent-color:var(--green)}
+/* Intelligence: moon is a visible summary, not a sixth tile */
+.moon-overview{display:grid;grid-template-columns:minmax(170px,.7fr) minmax(0,2fr);gap:12px 24px;align-items:center;margin:16px 0}
+.moon-overview .moon-list{grid-template-columns:repeat(4,minmax(0,1fr))}
+.moon-note{grid-column:1/-1;margin:0;color:var(--muted);font-size:12px}
+.intel-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:12px}
+.intel-grid .intel-card{box-sizing:border-box;width:100%;min-width:0;min-height:205px;height:100%;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:9px;padding:16px}
+.intel-grid .intel-card h2{margin:0;line-height:1.2;min-height:2.4em;font-size:17px}
+.intel-grid .intel-card p{margin:0;flex:1;line-height:1.45;font-size:13px}
+.intel-grid .intel-card .tag{margin-top:auto;align-self:flex-start}
+.plant-now-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.plant-now-columns section{min-width:0;background:var(--paper,#f3ebdd);border:1px solid rgba(64,88,61,.14);border-radius:12px;padding:15px}
+.plant-now-columns h3{margin:5px 0 8px;color:var(--green)}
+.plant-now-columns ul{margin:0;padding-left:18px}
+.plant-now-columns li{margin:0 0 7px;line-height:1.45}
+.planting-method-note{background:#f4efdf;border-left:3px solid var(--gold,#d4ae58);padding:13px 15px;border-radius:8px;line-height:1.5}
+@media(max-width:1050px){.intel-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.intel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.intel-grid .intel-card{min-height:185px;padding:13px}.moon-overview{grid-template-columns:1fr}.moon-overview .moon-list{grid-template-columns:repeat(4,minmax(0,1fr))}.seed-library-head{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.intel-grid{grid-template-columns:1fr}.intel-grid .intel-card{min-height:0}.intel-grid .intel-card h2{min-height:0}.moon-overview .moon-list{grid-template-columns:repeat(2,minmax(0,1fr))}.plant-now-columns{grid-template-columns:1fr}.seed-view-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.seed-view-tabs .pill{width:100%;white-space:normal}.seed-packet-row{align-items:flex-start}.stock-switch{font-size:11px}.seed-packet-main{padding-top:2px}}
