@@ -1,0 +1,31 @@
+MĀRA KAI — unified botanical edition · 2 January 2027
+
+INSTALL
+Extract the ZIP. Merge the contained folders and files into the root of your
+existing Mara-Kai GitHub repository. Replace the existing matching files;
+do not delete your repository or clear browser site data.
+The README is unchanged. Your existing IndexedDB name and database version
+are also unchanged. Back up garden data before updating.
+
+This full build combines the last saved calendar / planting / archive build,
+the previous artwork patch and the new unified design.
+It does not include private garden records or any backend.
+
+WHAT CHANGED
+- Transparent botanical artwork, species-specific catalogue links and consistent
+  specimen cards, with near varieties intentionally sharing the parent art.
+- Top-down illustrations for all existing map feature types, seasonal tree
+  canopies and fruit-tree artwork; existing move, resize and rotate handlers
+  preserved. North-rotated dragging uses the map world's coordinate transform.
+- Matching navigation and action icons; local moon discs and coloured sprout
+  event icons; harvest, compost and worm-farm illustrations.
+- Seed availability views inside the one crop-family catalogue, improved packet
+  name matching, search focus, and removal of the redundant planting location note.
+- Responsive UI styling and updated offline cache for the current assets.
+
+TESTING
+All 10 screen templates were executed in a controlled DOM test harness with
+sample records. All 121 distinct catalogue names matched a local artwork file;
+the image files, SVGs, JS syntax, precache paths and archive integrity were checked.
+The live browser/mobile test could not be completed in this environment.
+Solar/shade preview remains indicative; live weather services have not been added.

@@ -244,3 +244,239 @@ body{background-image:url('../images/paper-grain.svg');background-repeat:repeat;
 .month-guide-detail p{font-size:11px;line-height:1.6;color:var(--muted);margin:7px 0 0}
 @media(max-width:850px){.calendar-moon-top{grid-template-columns:1fr}.calendar-moon-top .moon-garden-tip{grid-column:1}.moon-garden-tip{flex-direction:column;gap:5px}}
 @media(max-width:600px){.calendar-moon-top .moon-calendar-list{grid-template-columns:repeat(4,minmax(0,1fr))}.moon-calendar-event{padding:9px 3px}.moon-calendar-event strong{font-size:9px}}
+
+/* Botanical artwork polish — keep the illustration separate from the paper. */
+.hero { gap:clamp(12px,3vw,38px); isolation:isolate; }
+.hero::after { content:none; display:none; }
+.hero > div:first-child { flex:1 1 0; min-width:0; position:relative; z-index:1; }
+.hero-art { flex:0 1 auto; display:block; width:clamp(180px,30%,340px); height:auto; max-height:184px; object-fit:contain; background:none; border:0; border-radius:0; position:relative; z-index:1; }
+.plant-card img,.seed-card img,.seed-crop-card img,.library-card img,.seed-packet-row>img { border-radius:12px; background:#f0e8d8; object-fit:contain; padding:3px; }
+.plant-detail>img { object-fit:contain; padding:7px; border-radius:12px; }
+@media(max-width:650px) {
+  .hero { gap:10px; padding:18px 16px; }
+  .hero-art { width:clamp(92px,34%,150px); max-height:116px; flex-shrink:0; }
+  .hero h2 { font-size:clamp(18px,5.1vw,23px); }
+  .hero p { font-size:11px; }
+}
+@media(max-width:350px) {
+  .hero { align-items:center; gap:8px; padding:15px 12px; }
+  .hero-art { width:86px; max-height:95px; }
+}
+
+/* MĀRA KAI — unified botanical edition */
+:root{
+ --paper:#f1eadb;--card:#fbf7ee;--green:#40583d;--sage:#899779;
+ --tomato:#b95742;--gold:#d4ae58;--ink:#34352d;--muted:#6f6a5b;
+ --line:#d7cbb3;--surface:#fcf9f1;--art-paper:#f0eadd;
+ --shadow:0 4px 18px #58442b0d;--radius:15px;
+}
+body{line-height:1.45;color:var(--ink)}
+button,input,select,textarea{touch-action:manipulation}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid #82936d;outline-offset:3px}
+.sidebar{background:linear-gradient(160deg,#e9e2cf,#e5dcc8);overflow:auto;overscroll-behavior:contain}
+.brand{padding-bottom:23px}
+.nav-link{min-height:42px;font-size:13px;font-weight:600;line-height:1.3}
+.nav-group{color:#786e5a}
+.nav-icon,.nav-link .nav-icon{flex:0 0 20px;display:grid;place-items:center}
+.ui-icon{width:22px;height:22px;display:inline-block;object-fit:contain;vertical-align:middle;flex:none}
+.nav-link.active .ui-icon{filter:brightness(0) invert(.96)}
+.side-foot{margin-top:auto;padding-top:14px}
+.topbar{margin-bottom:24px}
+.topbar h1{line-height:1.17}
+.main-area{align-self:start}
+.panel,.stat,.plant-card,.seed-card,.garden-map-panel,.empty{border-radius:var(--radius)}
+.panel{background:var(--surface);border-color:var(--line);box-shadow:var(--shadow)}
+.panel p.sub,.sub{font-size:12px;line-height:1.55;color:var(--muted)}
+.section-head{gap:12px;flex-wrap:wrap}
+.section-head h2,.panel h2{line-height:1.3}
+.btn{min-height:40px;line-height:1.25;white-space:normal}
+.btn.small{min-height:34px}
+.icon-btn{min-width:39px;min-height:39px;display:inline-grid;place-items:center}
+.icon-btn.mobile-menu{display:none}
+.btn.secondary{background:#f8f3e8}
+.pill-row{gap:7px}
+.pill{min-height:34px;line-height:1.25}
+.eyebrow{color:#746e5e;letter-spacing:1.5px}
+.hero{background:linear-gradient(108deg,#e5e8d8 0%,#efe5cf 100%);border-color:#c9c9ad;min-height:188px;padding:25px 29px}
+.hero-art{width:clamp(178px,32%,340px);max-height:183px;filter:none}
+.hero h2{line-height:1.2}
+.hero p{line-height:1.55}
+.quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.quick{background:linear-gradient(150deg,#faf6eb,#f0ebdc);min-height:89px;border-color:#ddd0b8;padding:11px 7px}
+.quick .quick-icon{display:grid;place-items:center;width:36px;height:36px;margin:0 auto 7px;border-radius:10px;background:#e7ead9}
+.quick-icon .ui-icon{width:23px;height:23px}
+.quick strong{font-size:12px;font-weight:600}
+.illustrated-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:106px;padding:17px}
+.illustrated-empty>img{width:70px;height:70px;object-fit:contain;margin-bottom:8px}
+.illustrated-panel{display:flex;align-items:center;gap:18px}
+.illustrated-panel .panel-art{width:clamp(85px,25%,140px);height:118px;object-fit:contain;flex:none}
+.illustrated-panel p.sub{margin:8px 0 0}
+.library-title{justify-content:flex-start;align-items:center}
+.library-title>img{width:73px;height:67px;object-fit:contain;flex:none}
+.library-title>div{flex:1;min-width:0}
+.library-title>span{margin-left:auto}
+#library-list{display:block}
+.library-family{border-top:1px solid #e7decb;padding-top:14px;margin:20px 0 26px}
+.library-family:first-child{border-top:0;padding-top:0}
+.library-family-head{border-bottom:0;margin:0 0 9px;padding:0}
+.library-family-head h3,.seed-catalog-family h3{font-size:17px;font-weight:400;letter-spacing:-.15px}
+.library-family-head span{font-size:11px}
+.seed-catalog-family{padding:12px 0 0;border-top:1px solid #e7decb}
+.seed-catalog-family:first-child{border-top:0}
+.seed-catalog-family h3{margin:3px 0 12px}
+.library-family .library-grid,.seed-crop-grid{grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:10px}
+.library-card,.seed-crop-card{min-width:0;min-height:118px;display:grid;grid-template-columns:1fr;grid-template-rows:78px auto;justify-items:center;align-items:center;gap:5px;padding:8px;background:linear-gradient(145deg,#fcf9f1,#f8f3e8);border:1px solid #dfd4bf;border-radius:13px;text-align:center;position:relative}
+.library-card:hover,.seed-crop-card:hover{border-color:#9eae8d;background:#fcfaf3}
+.library-card img,.seed-crop-card img{width:100%;height:78px;max-width:120px;object-fit:contain;padding:3px;background:none;border:0;border-radius:0;margin:0 auto}
+.library-card span,.seed-crop-card span{display:grid;gap:3px;text-align:center;width:100%;min-width:0;line-height:1.25;align-self:start;padding:0 1px}
+.library-card strong,.seed-crop-card strong{font:600 13px/1.3 Georgia,serif;color:var(--green);overflow-wrap:anywhere}
+.library-card small,.seed-crop-card small{font-size:11px;line-height:1.25;color:#746b5b;overflow-wrap:anywhere}
+.library-card b,.seed-crop-card b{display:none}
+.library-card:focus-visible,.seed-crop-card:focus-visible{outline-offset:2px}
+.plant-card{padding:11px;gap:12px;min-width:0}
+.plant-card img,.seed-card img,.seed-packet-row>img{width:68px;height:68px;object-fit:contain;background:#f1ebdf;border:1px solid #e6decc;border-radius:11px;padding:6px;flex:none}
+.plant-detail>img{width:132px;height:132px;object-fit:contain;background:none;padding:4px}
+.guide-grid>div{background:#f6f1e5}
+.seed-card>div{min-width:0}
+.stock-view{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 15px}
+.stock-view .pill{font-size:12px}
+.stock-count{color:var(--green);font-size:11px}
+.intel-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.intel-grid .intel-card{background:#faf6ec;min-height:175px;gap:9px;padding:14px}
+.intel-grid .intel-card h2{font-size:16px}
+.intel-grid .intel-card p{font-size:12px}
+.intel-icon,.seasonal-icon{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#e8eadc;flex:none}
+.intel-icon .ui-icon,.seasonal-icon .ui-icon{width:25px;height:25px}
+.moon-banner,.calendar-moon-top{background:linear-gradient(115deg,#e6e9da,#eee7d7)}
+.moon-disc{width:32px;height:32px;display:block;object-fit:contain}
+.moon-item,.moon-calendar-event{min-width:0;background:rgba(255,250,241,.65);border:1px solid #dedcc7;border-radius:10px}
+.moon-item>span,.moon-calendar-event>span{display:grid;place-items:center}
+.moon-item strong,.moon-calendar-event strong{font-size:11px;line-height:1.25}
+.moon-item small,.moon-calendar-event small{font-size:10px;line-height:1.25}
+.calendar-moon-symbol{display:flex;align-items:center;justify-content:center;flex:none}
+.calendar-moon-symbol .moon-disc{width:18px;height:18px}
+.calendar-legend{background:#f2ecdf}
+.calendar-legend span{font-size:11px}
+.cal-day{background:#fbf8ef;min-height:82px;gap:4px}
+.cal-day.today{background:#faeee4}
+.cal-day.has-events{background:#edf0e3}
+.cal-day.today.has-events{border-color:var(--tomato)}
+.cal-day-top b{margin:0;line-height:1.2}
+.cal-sprouts{gap:2px}
+.calendar-sprout{object-fit:contain}
+.seasonal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.seasonal-action{height:100%;background:#f8f3e8;padding:15px}
+.seasonal-action h3{margin:10px 0 5px}
+.garden-map-panel{background:#fcf8ee;padding:13px}
+.garden-map-canvas{background:#c4cfa7;border:1px solid #a6b38d;box-shadow:inset 0 0 0 3px #f7f1df}
+.garden-map-svg{min-height:0;width:100%;height:auto;display:block;aspect-ratio:1000/620;overflow:hidden}
+.map-feature .feature-label-bg{fill:#faf4e5;opacity:.96}
+.map-feature .rotate-glyph{opacity:0;pointer-events:none}
+.map-feature:hover .rotate-glyph,.map-feature.selected .rotate-glyph{opacity:1}
+.map-feature:focus-visible{outline:none;filter:drop-shadow(0 0 3px #b95742)}
+.feature-symbol{width:42px;height:42px;background:#ecebdc;border:1px solid #ddd9c3}
+.feature-symbol img{width:100%;height:100%;object-fit:contain;padding:3px}
+.map-feature-row{gap:8px}
+.map-feature-row strong{font-size:12px}
+.map-feature-row small,.zone-card-copy small{font-size:11px}
+.zone-card-copy strong{font-size:13px}
+.map-feature-row .text-btn{font-size:11px;padding:6px 4px}
+.zone-card{cursor:pointer}
+.zone-edit{min-height:30px}
+.map-caption{font-size:11px}
+table td,table th{overflow-wrap:anywhere}
+.modal-card{max-width:100%}
+.form-field label{line-height:1.3}
+.field,select,textarea{min-width:0;max-width:100%}
+.footer{color:#776e5d}
+@media(max-width:1250px){
+ .intel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .intel-grid .intel-card:last-child{grid-column:1/-1}
+ .intel-grid .intel-card{min-height:145px}
+ .intel-grid .intel-card h2{min-height:0}
+}
+@media(max-width:900px){
+ .library-family .library-grid,.seed-crop-grid{grid-template-columns:repeat(auto-fill,minmax(135px,1fr))}
+ .moon-banner,.calendar-moon-top{grid-template-columns:1fr}
+ .hero h2{font-size:24px}
+}
+@media(max-width:650px){
+ .icon-btn.mobile-menu{display:inline-grid}
+ .sidebar{height:100dvh;max-width:86vw;padding-top:max(15px,env(safe-area-inset-top))}
+ .main-area{padding:16px 13px 20px}
+ .topbar{margin-bottom:18px;padding-bottom:13px;align-items:center}
+ .topbar h1{font-size:24px;overflow-wrap:anywhere}
+ .top-actions{gap:5px;flex-shrink:0}
+ .eyebrow{font-size:9px;letter-spacing:1px}
+ .hero{padding:19px 15px;gap:8px;min-height:155px}
+ .hero h2{font-size:clamp(18px,5vw,23px)}
+ .hero-art{width:clamp(92px,34%,145px);max-height:118px}
+ .hero p{font-size:12px}
+ .panel{padding:15px}
+ .panel h2{font-size:17px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .quick-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .quick{min-height:85px;padding:8px 4px}
+ .quick strong{font-size:11px}
+ .quick .quick-icon{width:31px;height:31px}
+ .quick-icon .ui-icon{width:21px;height:21px}
+ .library-family .library-grid,.seed-crop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .library-card,.seed-crop-card{min-height:114px;padding:7px 5px;grid-template-rows:68px auto}
+ .library-card img,.seed-crop-card img{height:68px;max-width:110px}
+ .library-card strong,.seed-crop-card strong{font-size:13px}
+ .library-card small,.seed-crop-card small{font-size:10px}
+ .library-title>img{width:57px;height:55px}
+ .plant-detail>img{width:88px;height:88px}
+ .illustrated-panel .panel-art{width:87px;height:90px}
+ .moon-banner .moon-list,.calendar-moon-top .moon-calendar-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .moon-calendar-event,.moon-item{padding:10px}
+ .intel-grid{grid-template-columns:1fr;gap:8px}
+ .intel-grid .intel-card,.intel-grid .intel-card:last-child{display:grid;grid-template-columns:42px minmax(0,1fr);grid-column:auto;min-height:0;align-items:start;gap:5px 12px;padding:12px}
+ .intel-grid .intel-card .intel-icon{grid-row:1/4}
+ .intel-grid .intel-card h2,.intel-grid .intel-card p,.intel-grid .intel-card .tag{grid-column:2}
+ .intel-grid .intel-card .tag{justify-self:start}
+ .calendar-month-panel{padding:10px}
+ .calendar-head{gap:7px}
+ .calendar-head h2{font-size:18px}
+ .calendar-grid{gap:3px}
+ .cal-day{min-height:60px;padding:4px 2px}
+ .cal-weekday{font-size:10px}
+ .cal-day-top b{font-size:11px}
+ .calendar-moon-symbol .moon-disc{width:15px;height:15px}
+ .calendar-sprout{width:13px;height:13px}
+ .cal-sprouts{gap:0}
+ .calendar-legend{gap:5px 10px;padding:8px 5px}
+ .calendar-legend span{font-size:10px}
+ .calendar-legend .calendar-sprout{width:15px;height:15px}
+ .seasonal-grid{gap:8px}
+ .seasonal-action{padding:11px}
+ .seasonal-action h3{font-size:14px;line-height:1.3}
+ .seasonal-action p{font-size:12px}
+ .garden-map-panel{padding:9px}
+ .garden-map-toolbar{gap:7px;flex-wrap:wrap}
+ .garden-map-toolbar .map-key{width:100%}
+ .garden-map-toolbar label{font-size:12px}
+ .garden-map-svg{min-height:0}
+ .map-caption{flex-wrap:wrap;gap:4px;font-size:10px}
+ .map-feature-row{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:6px 8px;padding:9px 5px}
+ .map-feature-row>div{min-width:0;grid-column:2/4}
+ .map-feature-row .text-btn:nth-of-type(1){grid-column:2;justify-self:start}
+ .map-feature-row .text-btn:nth-of-type(2){grid-column:3}
+ .zone-edit{min-height:35px}
+ .toolbar .search{flex:1;min-width:135px}
+ .form-field input,.form-field select,.form-field textarea,.search input{font-size:16px}
+}
+@media(max-width:360px){
+ .main-area{padding-left:10px;padding-right:10px}
+ .hero-art{width:82px}
+ .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .calendar-moon-symbol .moon-disc{width:12px;height:12px}
+ .calendar-sprout{width:11px;height:11px}
+ .seasonal-grid{grid-template-columns:1fr}
+}
+.cal-day.selected-date{box-shadow:inset 0 0 0 2px #82936d;background:#e8eddf}
+.cal-day.today.selected-date{box-shadow:inset 0 0 0 1px var(--tomato)}
+.page-art-heading{justify-content:flex-start;align-items:center}
+.page-art-heading>img{width:66px;height:60px;object-fit:contain;flex:none}
+.page-art-heading>h2{flex:1;min-width:120px}
+@media(max-width:650px){.page-art-heading>img{width:48px;height:47px}.page-art-heading>h2{min-width:90px}}
