@@ -1,31 +1,26 @@
-MĀRA KAI — unified botanical edition · 2 January 2027
+MĀRA KAI — Garden Companion · 3 January 2027 (NZ time)
 
-INSTALL
-Extract the ZIP. Merge the contained folders and files into the root of your
-existing Mara-Kai GitHub repository. Replace the existing matching files;
-do not delete your repository or clear browser site data.
-The README is unchanged. Your existing IndexedDB name and database version
-are also unchanged. Back up garden data before updating.
+Verified against the supplied Mara-Kai-main.zip.
+Upload the contents of this ZIP to the root of your existing repository,
+keeping the folder structure and replacing matching files. Do not delete
+other repository files. Export a backup from the app before updating.
 
-This full build combines the last saved calendar / planting / archive build,
-the previous artwork patch and the new unified design.
-It does not include private garden records or any backend.
+This package contains the nine application changes plus these release notes.
+The README, existing botanical artwork and database name/version are unchanged.
 
-WHAT CHANGED
-- Transparent botanical artwork, species-specific catalogue links and consistent
-  specimen cards, with near varieties intentionally sharing the parent art.
-- Top-down illustrations for all existing map feature types, seasonal tree
-  canopies and fruit-tree artwork; existing move, resize and rotate handlers
-  preserved. North-rotated dragging uses the map world's coordinate transform.
-- Matching navigation and action icons; local moon discs and coloured sprout
-  event icons; harvest, compost and worm-farm illustrations.
-- Seed availability views inside the one crop-family catalogue, improved packet
-  name matching, search focus, and removal of the redundant planting location note.
-- Responsive UI styling and updated offline cache for the current assets.
+Changes:
+- Garden map zoom, easier selection/move/resize, dimensions, zone focus,
+  estimated sun position and shade.
+- Planting lifecycle: edit, transplant, finish, archive and resume.
+- Recurring care checks, manual logging, duplicate prevention and succession.
+- Seed packet classification, stock, editing, removal and custom crops.
+- Seasonal advice, crop rotation, estimated harvests and local weather.
+- Calendar events, linked harvests, journal photographs and safer backups.
+- New tomato install icon, updated offline cache.
 
-TESTING
-All 10 screen templates were executed in a controlled DOM test harness with
-sample records. All 121 distinct catalogue names matched a local artwork file;
-the image files, SVGs, JS syntax, precache paths and archive integrity were checked.
-The live browser/mobile test could not be completed in this environment.
-Solar/shade preview remains indicative; live weather services have not been added.
+Verification: tested 10 screen templates, 121 catalogue crops, all 181
+precache paths, and simulated database operations and backup validation.
+The update was overlaid on the supplied GitHub ZIP and matched the tested
+release files exactly. Android touchscreen, installation, live forecast and
+real-browser offline behaviour still require device testing. Shade,
+harvest and lunar guidance are indicative; Maramataka is locally specific.
